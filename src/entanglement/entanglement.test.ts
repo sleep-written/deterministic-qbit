@@ -94,3 +94,15 @@ Deno.test('Remove entanglement with numbers (cross reference)', () => {
     assertEquals(entanglement.getEntangled(666), null);
     assertEquals(entanglement.getEntangled(999), null);
 });
+
+Deno.test('Entanglement numbers to string', () => {
+    const entanglement = new Entanglement<number>();
+    entanglement.entangle(1, 2, 3);
+    entanglement.entangle(4, 5, 6);
+    entanglement.entangle(7, 8, 9);
+
+    assertEquals(
+        entanglement.toString(),
+        `Entanglement([ 1, 2, 3 ], [ 4, 5, 6 ], [ 7, 8, 9 ])`
+    );
+});
