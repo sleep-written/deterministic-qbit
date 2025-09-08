@@ -1,5 +1,13 @@
 {
+    "compilerOptions": {
+        "verbatimModuleSyntax": true
+    },
+    "test": {
+        "include": [
+            "./src/**/*.test.ts"
+        ]
+    },
     "imports": {
-        "decimal.js": "npm:decimal.js@^10.6.0"
+        "@std/assert": "jsr:@std/assert@^1.0.14"
     }
 }
