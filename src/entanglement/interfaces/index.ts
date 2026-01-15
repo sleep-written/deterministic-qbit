@@ -1,0 +1,1 @@
+export type { EntanglementSystem } from './entanglement-system.ts';

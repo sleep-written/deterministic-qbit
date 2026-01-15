@@ -1,0 +1,1 @@
+export type CollapseFn = (basis: boolean) => boolean;
